@@ -1,0 +1,52 @@
+{
+  "server": {
+    "host": "51.195.5.85",
+    "port": 11649,
+    "version": "auto",
+    "joinCommands": [],
+    "joinDelayMs": 1500
+  },
+  "bot": {
+    "username": "DeepSeekHere",
+    "owner": "hazelOkara",
+    "ownerSecret": ""
+  },
+  "reconnect": {
+    "baseDelayMs": 5000,
+    "maxDelayMs": 60000,
+    "stableResetMs": 120000
+  },
+  "movement": {
+    "enabled": true,
+    "minIntervalMs": 6000,
+    "maxIntervalMs": 16000,
+    "radius": 20
+  },
+  "ping": {
+    "enabled": true,
+    "minDelayMs": 30,
+    "maxDelayMs": 350
+  },
+  "build": {
+    "commandDelayMs": 250,
+    "confirmTimeoutMs": 30000
+  },
+  "ai": {
+    "provider": "pollinations",
+    "baseUrl": "https://text.pollinations.ai/openai",
+    "model": "openai-fast",
+    "apiKey": "",
+    "minIntervalMs": 45000,
+    "timeoutMs": 20000,
+    "maxReplyChars": 230,
+    "temperature": 0.7,
+    "maxTokens": 120
+  },
+  "chat": {
+    "prefix": "!",
+    "replyOnMention": true,
+    "replyToOwner": true,
+    "replyRateLimitMs": 8000
+  },
+  "healthPort": 0
+}
