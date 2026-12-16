@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: deepseekhere
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: MC_HOST
+        value: 51.195.5.85
+      - key: MC_PORT
+        value: "11649"
+      - key: BOT_USERNAME
+        value: DeepSeekHere
+      - key: BOT_OWNER
+        value: hazelOkara
+      - key: AI_PROVIDER
+        value: pollinations
+      - key: AI_MODEL
+        value: openai-fast
+      - key: NODE_ENV
+        value: production
