@@ -1,0 +1,17 @@
+[Unit]
+Description=DeepSeekHere Minecraft bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/deepseek-here
+ExecStart=/usr/bin/node index.js
+Restart=on-failure
+RestartSec=5
+Environment=NODE_ENV=production
+# Environment=AI_API_KEY=your-key-here
+# Environment=HEALTH_PORT=8080
+
+[Install]
+WantedBy=multi-user.target
